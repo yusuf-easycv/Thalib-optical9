@@ -1,0 +1,24 @@
+THALIB OPTICAL CENTER — SPCK EDITOR SETUP
+
+PROJECT FILES
+- index.html
+- manifest.webmanifest
+- sw.js
+- assets/icon-192.png
+- assets/icon-512.png
+- assets/logo.jpg (backup copy of the exact logo; the visible logo is also embedded in index.html)
+
+HOW TO ADD TO SPCK
+1. Download and extract this ZIP.
+2. In SPCK Editor, create/open a project named Thalib Optical Center.
+3. Copy ALL extracted files and folders into the project root. Keep the assets folder.
+4. Open index.html and use SPCK's Preview/Run option (serve it over localhost; do not open the file as file://).
+5. For the public site, upload ALL project contents to the root of the GitHub repository Thalib-optical-6, replacing old files, then commit.
+6. Wait for GitHub Pages to deploy. Open https://yusuf-easycv.github.io/Thalib-optical-6/ and refresh.
+
+IMPORTANT
+- The exact gold-and-navy logo is embedded directly in index.html, so it will still display even if the assets/logo.jpg path is accidentally broken.
+- Keep manifest.webmanifest, sw.js, and assets/icon-192.png + assets/icon-512.png at the same project level/paths shown above.
+- To install on Android, use Chrome menu > Install app or Add to Home screen after deployment. An installed PWA opens in its own app window without the normal browser address bar, but it is still a web app, not a standalone APK.
+- If Chrome doesn't offer install, ensure the site is HTTPS and the manifest and service worker load from the same project path.
+- This app's browser storage is not a secure cloud database. Don't store confidential patient data without a secure backend.
